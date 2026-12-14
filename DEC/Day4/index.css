@@ -21,7 +21,7 @@ h1 {
   border: 1px solid red;
   height: 400px;
   background-color: aquamarine;
-  background-image: url("./bgimage.png");
+  background-image: url("./bgimage.jpg");
   background-repeat: no-repeat;
   /* background-repeat: repeat-x;
   background-repeat: repeat-y; */
