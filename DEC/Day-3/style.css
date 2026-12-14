@@ -1,0 +1,40 @@
+*{
+margin: 0;
+padding: 0;
+font-family: 'Times New Roman', Times, serif;
+} 
+
+/* h1{
+    border: 1px solid red;
+}
+#heading-id{
+   background-color: aqua ;
+}
+
+.this-class-heading{
+    background-color: aquamarine;
+}
+ 
+p, button, span, ul, li, #heading-id{
+    border: 5px solid yellow;
+} */ */
+ .container{
+    border: 1px solid red;
+ }
+ .container p{
+   background-color: aqua;
+ }
+.container > p{
+    border: 5px solid blue;
+}
+
+.container{
+    border: 1px solid red;
+ }
+
+.container > div p + button {
+    
+background-color:red;
+}
+
+ 
